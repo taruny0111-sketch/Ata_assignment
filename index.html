@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Flashcards Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app" role="application">
+    <header>
+      <h1>
+        <input id="deckTitle" value="Machine Learning Basics" aria-label="Deck title" />
+      </h1>
+      <div class="meta">
+        <div class="small">Score: <strong id="score">0 / 0</strong></div>
+        <div class="small">Card: <strong id="cardIndex">1 / 1</strong></div>
+      </div>
+    </header>
+
+    <div class="main">
+      <div class="cardWrap">
+        <div class="flashcard" role="region" aria-label="Flashcard">
+          <div id="cardInner" class="cardInner">
+            <div class="face front">
+              <div class="qtext" id="questionText">Question will appear here</div>
+            </div>
+            <div class="face back">
+              <div class="atext" id="answerText">Answer will appear here</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button id="prevBtn" class="btn-ghost">◀ Prev</button>
+          <button id="showBtn">Show Answer</button>
+          <button id="nextBtn" class="btn-ghost">Next ▶</button>
+        </div>
+
+        <div class="qaButtons">
+          <button id="knewBtn" class="btn-primary" disabled>I knew it</button>
+          <button id="didntBtn" disabled>I didn't</button>
+        </div>
+
+        <div class="note">Tip: Press Space to toggle answer, ←/→ for prev/next.</div>
+      </div>
+
+      <aside>
+        <div class="score">
+          <div>
+            <div class="small">Progress</div>
+            <div id="progressTxt"><strong>0%</strong></div>
+          </div>
+          <div style="width:50%">
+            <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+          </div>
+        </div>
+
+        <div class="deckList">
+          <div class="small"><strong>Starter deck (Machine Learning Basics)</strong></div>
+          <ul id="cardList"></ul>
+        </div>
+
+        <div class="note">“I knew it” / “I didn't” enable only after showing the answer.</div>
+      </aside>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
